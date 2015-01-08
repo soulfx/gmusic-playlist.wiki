@@ -4,4 +4,4 @@ I'm envisioning this wiki to be used somewhat like a forum.  I won't always be a
 
 I'm currently experimenting so hold on a bit while I try some things out.
 
-[How do I ask a question?](A1)
+[How do I ask a question?](How do I ask a question?)
