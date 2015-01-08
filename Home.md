@@ -5,3 +5,4 @@ I'm envisioning this wiki to be used somewhat like a forum.  I won't always be a
 I'm currently experimenting so hold on a bit while I try some things out.
 
 [How do I ask a question?](How do I ask a question?)
+[Will you get notified of new questions?](Will you get notified of new questions?)
