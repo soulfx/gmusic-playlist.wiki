@@ -1,4 +1,4 @@
-someone: I have a question I would like to ask about how to use software. How can I contact you or the community in general? Is there a forum that I can ask?
+[soulfx](http://github.com/soulfx): I have a question I would like to ask about how to use the software. How can I contact you or the community in general? Is there a forum that I can ask?
 
 ***
 
